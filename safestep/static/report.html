@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeStep — Report a Scam</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="badge">COMMUNITY DATABASE</span>
+        <h1>Report a Scam</h1>
+        <p>Submit a suspicious number, link, fake receipt, or agency to help warn others.</p>
+      </div>
+      <nav class="header-actions">
+        <a href="/" class="btn btn-primary nav-link-btn">SMS Verifier</a>
+        <a href="/database" class="btn btn-ghost nav-link-btn">Database</a>
+        <a href="/about" class="btn btn-ghost nav-link-btn">About</a>
+        <a href="/guide" class="btn btn-ghost nav-link-btn">Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow-layout">
+    <section class="card">
+      <div class="card-header">
+        <h2>Submit a Scam Report</h2>
+        <p class="subtext">
+          Enter the target (phone number, URL, or agency name), pick a category, and add a short note on what happened.
+        </p>
+      </div>
+
+      <form id="dedicatedReportForm" class="report-box">
+        <div class="form-row">
+          <input
+            type="text"
+            id="targetInput"
+            class="input-field"
+            placeholder="Number, link, or agency"
+            required
+          />
+          <select id="categoryInput" class="input-field">
+            <option value="Fake Receipt">Fake Receipt</option>
+            <option value="Phishing Link">Phishing Link</option>
+            <option value="Fake Agency">Fake Agency</option>
+            <option value="Other Scam">Other Scam</option>
+          </select>
+        </div>
+
+        <input
+          type="text"
+          id="descInput"
+          class="input-field"
+          placeholder="Short note on what happened"
+          required
+        />
+
+        <button type="submit" class="btn btn-danger">Publish Report</button>
+      </form>
+
+      <div id="submitStatus" class="result-box hidden"></div>
+    </section>
+  </main>
+
+  <script src="/static/report.js"></script>
+</body>
+</html>

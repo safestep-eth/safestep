@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeStep — Instant SMS &amp; Link Verifier</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="badge">ETHIOPIA FRAUD SHIELD</span>
+        <h1>SafeStep</h1>
+        <p>Check suspicious SMS messages and links before you trust or pay.</p>
+      </div>
+      <nav class="header-actions">
+        <a href="/about" class="btn btn-ghost nav-link-btn">About</a>
+        <a href="/database" class="btn btn-primary nav-link-btn">Database</a>
+        <a href="/guide" class="btn btn-ghost nav-link-btn">Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow-layout">
+    <section class="card">
+      <div class="card-header">
+        <h2>Instant SMS &amp; Link Verifier</h2>
+        <p class="subtext">Paste a suspicious bank or Telebirr message to check for fake links, PIN traps, or known scammer records.</p>
+      </div>
+
+      <textarea id="smsInput" rows="5" placeholder="Paste the full SMS text here..."></textarea>
+
+      <div class="button-row">
+        <button type="button" id="scanSmsBtn" class="btn btn-primary">Verify Message</button>
+        <button type="button" id="clearSmsBtn" class="btn btn-ghost">Clear</button>
+      </div>
+
+      <div id="scanResult" class="result-box hidden"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

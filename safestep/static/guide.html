@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeStep — Step-by-Step Guide</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="badge">HOW TO USE SAFESTEP</span>
+        <h1>Step-by-Step Guide</h1>
+        <p>Follow each step one by one to check messages and report scams safely.</p>
+      </div>
+      <nav class="header-actions">
+        <a href="/" class="btn btn-primary nav-link-btn">SMS Verifier</a>
+        <a href="/about" class="btn btn-ghost nav-link-btn">About</a>
+        <a href="/database" class="btn btn-ghost nav-link-btn">Database</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow-layout">
+    <section class="card">
+      <div class="card-header">
+        <span class="guide-step-pill" id="stepCounter">Step 1 of 4</span>
+        <h2 id="stepTitle">Step 1: Copy the Suspicious SMS or Link</h2>
+        <p class="subtext" id="stepText">
+          Copy the suspicious message, link, or payment claim from your phone or chat. Never type your PIN, OTP, or password into any link.
+        </p>
+      </div>
+
+      <div class="guide-controls">
+        <button type="button" id="prevBtn" class="btn btn-ghost" disabled>Previous</button>
+        <button type="button" id="nextBtn" class="btn btn-primary">Next Step</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/guide.js"></script>
+</body>
+</html>

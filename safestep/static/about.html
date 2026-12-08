@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeStep — About &amp; Overview</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="badge">PROJECT OVERVIEW</span>
+        <h1>About SafeStep</h1>
+        <p>What SafeStep does, the fraud problem it solves, how it works, and why it matters.</p>
+      </div>
+      <nav class="header-actions">
+        <a href="/" class="btn btn-primary nav-link-btn">SMS Verifier</a>
+        <a href="/database" class="btn btn-ghost nav-link-btn">Database</a>
+        <a href="/guide" class="btn btn-ghost nav-link-btn">Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow-layout">
+    <section class="card">
+      <div class="card-header">
+        <h2>What Problem SafeStep Solves</h2>
+        <p class="subtext">
+          Scammers target everyday mobile and digital users with convincing payment messages, fake links, edited receipts, and upfront fee traps. When someone is in a hurry—trying to confirm a transfer, claim a bonus, or apply for an opportunity—a single wrong click or rushed payment can cause real financial loss.
+        </p>
+        <p class="subtext mt-10">
+          Many people only discover a message or number is fake after money or account access is already gone, and warnings are often spread across chats instead of easy to check in one place.
+        </p>
+      </div>
+
+      <div class="card-header mt-20">
+        <h2>What SafeStep Does</h2>
+        <ol class="written-steps">
+          <li><strong>Instant SMS &amp; Link Verification (/):</strong> Lets users paste suspicious text messages or links to check for non-official links, PIN/OTP/password traps, urgent pressure words, and matches against known scam records.</li>
+          <li><strong>Community Scam Database (/database):</strong> Displays reported phone numbers, phishing links, fake receipts, and scam agencies immediately on load, with live search and a confirmation button so repeat warnings stand out.</li>
+          <li><strong>Quick Scam Reporting:</strong> Allows users who spot or experience a scam to submit a short report saved directly to the SQLite database so others can check it before trusting the same target.</li>
+          <li><strong>Step-by-Step Guidance (/guide):</strong> Walks first-time users through checking messages and using the database one step at a time.</li>
+        </ol>
+      </div>
+
+      <div class="card-header mt-20">
+        <h2>How It Works Under the Hood</h2>
+        <ul class="written-steps">
+          <li><strong>Rule + Database Analysis:</strong> The Flask backend (<code>app_2.py</code> + <code>detector.py</code>) checks message text for external links outside official transaction domains, high-risk keywords, payment/fee formatting, and matching numbers or links stored in the database.</li>
+          <li><strong>SQLite Storage &amp; Fast Reads:</strong> Reported scams and confirmation counts are stored in SQLite (<code>safestep.db</code>) with a short in-memory cache so searches and page loads stay fast.</li>
+          <li><strong>No Login Wall:</strong> Users do not have to create an account or log in to scan a message or search warnings, keeping lookup instant when time matters most.</li>
+        </ul>
+      </div>
+
+      <div class="step-focus-box mt-20">
+        <h3>Why SafeStep Matters</h3>
+        <p class="subtext">
+          Prevention works best when it is fast, clear, and accessible before a mistake happens. SafeStep gives everyday users a calm second check before they click a link, believe a screenshot, or send money—and turns individual warnings into shared protection for the community.
+        </p>
+      </div>
+
+      <div class="guide-controls mt-20">
+        <a href="/" class="btn btn-ghost nav-link-btn">Try SMS Verifier</a>
+        <a href="/guide" class="btn btn-primary nav-link-btn">Next: Step-by-Step Guide</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
